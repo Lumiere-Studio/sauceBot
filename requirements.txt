@@ -1,0 +1,7 @@
+# sauceBot v0.2 dependencies
+# Install: pip install -r requirements.txt
+
+requests>=2.31.0        # HTTP calls to Kalshi + NOAA APIs
+python-dotenv>=1.0.0    # Load .env file for API keys
+rich>=13.0.0            # Pretty terminal output (tables, colors)
+cryptography>=42.0.0    # RSA-PSS signing for Kalshi auth

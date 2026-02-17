@@ -1,0 +1,24 @@
+# sauceBot .gitignore
+
+# Environment secrets — NEVER commit these
+.env
+*.pem
+kalshi_private_key.pem
+
+# Data and logs
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
